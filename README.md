@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Unai Cadenas
 
-<!--
-**unaicadenas/unaicadenas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Estudiante de Ingeniería Informática**
+💻 **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+Soy un desarrollador apasionado por el **frontend** y el **diseño web**. Me gusta crear interfaces modernas, atractivas y funcionales, cuidando tanto la experiencia de usuario como la calidad del código.
+
+Actualmente continúo formándome en **ingeniería informática**, ampliando mis conocimientos en software, arquitectura y nuevas tecnologías.
+
+---
+
+## 🛠️ Tecnologías
+
+### 🌐 Frontend & Diseño
+- HTML, CSS, JavaScript  
+- React, Astro  
+- Tailwind CSS, Bootstrap  
+- Diseño web responsive y UI/UX  
+
+### ⚙️ Backend & Programación
+- PHP  
+- Java  
+- C++  
+
+### 🗄️ Bases de datos
+- MySQL  
+
+---
+
+## 📌 Objetivos
+- Especializarme en desarrollo frontend  
+- Profundizar en frameworks modernos  
+- Participar en proyectos reales y colaborativos  
+- Seguir aprendiendo y mejorando como desarrollador  
+
+---
+
+## 📫 Contacto
+Puedes seguir mi trabajo y evolución aquí en GitHub 🚀
+
+---
+
+⭐ *Gracias por visitar mi perfil*
