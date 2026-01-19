@@ -1,46 +1,30 @@
-# 👋 ¡Hola! Soy Unai Cadenas
+# 👋 Hola, soy Unai Cadenas
 
-🎓 **Estudiante de Ingeniería Informática**
-💻 **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)**
-
----
-
-## 🚀 Sobre mí
-Soy un desarrollador apasionado por el **frontend** y el **diseño web**. Me gusta crear interfaces modernas, atractivas y funcionales, cuidando tanto la experiencia de usuario como la calidad del código.
-
-Actualmente continúo formándome en **ingeniería informática**, ampliando mis conocimientos en software, arquitectura y nuevas tecnologías.
+🎓 **Estudiante de Ingeniería Informática**  
+💻 **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)**  
 
 ---
 
-## 🛠️ Tecnologías
-
-### 🌐 Frontend & Diseño
-- HTML, CSS, JavaScript  
-- React, Astro  
-- Tailwind CSS, Bootstrap  
-- Diseño web responsive y UI/UX  
-
-### ⚙️ Backend & Programación
-- PHP  
-- Java  
-- C++  
-
-### 🗄️ Bases de datos
-- MySQL  
+## Sobre mí
+Me interesa especialmente el **desarrollo frontend** y el **diseño web**. Disfruto creando interfaces simples, modernas y funcionales, cuidando la experiencia de usuario y el detalle visual.
 
 ---
 
-## 📌 Objetivos
-- Especializarme en desarrollo frontend  
-- Profundizar en frameworks modernos  
-- Participar en proyectos reales y colaborativos  
-- Seguir aprendiendo y mejorando como desarrollador  
+## Tecnologías
+**Frontend**  
+HTML · CSS · JavaScript · React · Astro · Tailwind · Bootstrap · WordPress  
+
+**Backend / Lenguajes**  
+PHP · Java · C++  
+
+**Bases de datos**  
+MySQL  
 
 ---
 
-## 📫 Contacto
-Puedes seguir mi trabajo y evolución aquí en GitHub 🚀
+## Objetivo
+Seguir aprendiendo y creciendo como desarrollador, participando en proyectos web de calidad.
 
 ---
 
-⭐ *Gracias por visitar mi perfil*
+⭐ Gracias por pasarte por mi perfil
