@@ -1,9 +1,6 @@
-# 👋 Hola, soy Unai Cadenas
-
-🎓 **Estudiante de Ingeniería Informática**  
-💻 **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)**  
-
----
+<p align="center">
+  <img src="assets/banner.svg" alt="Banner Unai Cadenas" width="100%" />
+</p>
 
 ## Sobre mí
 Me interesa especialmente el **desarrollo frontend** y el **diseño web**. Disfruto creando interfaces simples, modernas y funcionales, cuidando la experiencia de usuario y el detalle visual.
