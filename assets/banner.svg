@@ -31,7 +31,7 @@
     role: "Web Developer",
   </text>
   <text x="120" y="220" font-family="monospace" font-size="20" fill="#569CD6">
-    stack: ["HTML", "CSS", "JS"]
+    stack: ["HTML", "CSS", "JS", "React", "Astro", "Tailwind", "Bootstrap", "PHP", "MySQL"]
   </text>
   <text x="80" y="250" font-family="monospace" font-size="24" fill="#D16969">
     &#125;;
