@@ -1,44 +1,39 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg viewBox="0 0 1200 220"
-     xmlns="http://www.w3.org/2000/svg"
-     preserveAspectRatio="xMidYMid slice">
+<svg width="1280" height="320" viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ventana macOS -->
+  <rect width="1280" height="320" fill="#1e1e1e" rx="16" ry="16"/>
 
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0f9b8e"/>
-      <stop offset="100%" stop-color="#1cb5e0"/>
-    </linearGradient>
-  </defs>
+  <!-- Barra superior macOS -->
+  <path d="M0,48 Q0,0 16,0 H1264 Q1280,0 1280,48 Z" fill="#2d2d2d"/>
 
-  <rect width="1200" height="220" fill="url(#bg)"/>
+  <!-- Botones macOS -->
+  <circle cx="24" cy="24" r="9" fill="#ff5f56"/>
+  <circle cx="52" cy="24" r="9" fill="#ffbd2e"/>
+  <circle cx="80" cy="24" r="9" fill="#27c93f"/>
 
-  <g fill="rgba(255,255,255,0.18)" font-family="monospace" font-weight="bold">
-    <text x="80" y="90" font-size="48">&lt;/&gt;</text>
-    <text x="1030" y="95" font-size="40">{ }</text>
-    <text x="160" y="170" font-size="30">HTML</text>
-    <text x="920" y="170" font-size="30">CSS</text>
-    <text x="300" y="70" font-size="26">JS</text>
-  </g>
-
-  <g fill="rgba(255,255,255,0.12)">
-    <rect x="420" y="40" width="360" height="140" rx="12"/>
-    <circle cx="445" cy="60" r="6"/>
-    <circle cx="465" cy="60" r="6"/>
-    <circle cx="485" cy="60" r="6"/>
-  </g>
-
-  <text x="600" y="120" text-anchor="middle"
-        fill="#ffffff"
-        font-size="42"
-        font-family="Arial, Helvetica, sans-serif"
-        font-weight="bold">
-    Hola, soy Unai Cadenas
+  <!-- Texto en la barra superior -->
+  <text x="50%" y="30" fill="#d0d0d0" font-family="monospace" font-size="14" text-anchor="middle">
+    unaicadenas – portfolio
   </text>
 
-  <text x="600" y="155" text-anchor="middle"
-        fill="#e0f7fa"
-        font-size="22"
-        font-family="Arial, Helvetica, sans-serif">
-    Desarrollador Web
+  <!-- Comentario "Hey! I am Unai Cadenas" centrado un poco más abajo -->
+  <text x="80" y="110" fill="#6A9955" font-family="monospace" font-size="24">
+    // Hey! I am Unai Cadenas
+  </text>
+
+  <!-- Const profile alineada a la izquierda con más tabulación -->
+  <text x="80" y="140" font-family="monospace" font-size="24" fill="#D16969">
+    const profile = &#123;
+  </text>
+  <text x="120" y="170" font-family="monospace" font-size="20" fill="#DCDCAA">
+    name: "Unai Cadenas",
+  </text>
+  <text x="120" y="195" font-family="monospace" font-size="20" fill="#4EC9B0">
+    role: "Web Developer",
+  </text>
+  <text x="120" y="220" font-family="monospace" font-size="20" fill="#569CD6">
+    stack: ["HTML", "CSS", "JS"]
+  </text>
+  <text x="80" y="250" font-family="monospace" font-size="24" fill="#D16969">
+    &#125;;
   </text>
 </svg>
