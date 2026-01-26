@@ -1,39 +1,49 @@
-<svg width="1280" height="320" viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg">
-  <!-- Ventana macOS -->
-  <rect width="1280" height="320" fill="#1e1e1e" rx="16" ry="16"/>
+<svg width="1280" height="350" viewBox="0 0 1280 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo ventana -->
+  <rect x="0" y="0" width="1280" height="350" rx="22" fill="#1e1e1e" />
 
-  <!-- Barra superior macOS -->
-  <path d="M0,48 Q0,0 16,0 H1264 Q1280,0 1280,48 Z" fill="#2d2d2d"/>
+  <!-- Barra superior estilo macOS -->
+  <rect x="0" y="0" width="1280" height="52" rx="22" fill="#2d2d2d"/>
+  <rect x="0" y="30" width="1280" height="22" fill="#2d2d2d"/>
 
   <!-- Botones macOS -->
-  <circle cx="24" cy="24" r="9" fill="#ff5f56"/>
-  <circle cx="52" cy="24" r="9" fill="#ffbd2e"/>
-  <circle cx="80" cy="24" r="9" fill="#27c93f"/>
+  <circle cx="34" cy="26" r="9" fill="#ff5f56"/>
+  <circle cx="62" cy="26" r="9" fill="#ffbd2e"/>
+  <circle cx="90" cy="26" r="9" fill="#27c93f"/>
 
-  <!-- Texto en la barra superior -->
-  <text x="50%" y="30" fill="#d0d0d0" font-family="monospace" font-size="14" text-anchor="middle">
-    unaicadenas – portfolio
+  <!-- Título centrado -->
+  <text x="640" y="32"
+        text-anchor="middle"
+        fill="#cfcfcf"
+        font-size="18"
+        font-family="monospace">
+    unaicadenas – README.md
   </text>
 
-  <!-- Comentario "Hey! I am Unai Cadenas" centrado un poco más abajo -->
-  <text x="80" y="110" fill="#6A9955" font-family="monospace" font-size="24">
-    // Hey! I am Unai Cadenas
-  </text>
+  <!-- Contenido -->
+  <g transform="translate(640, 115)"
+     text-anchor="middle"
+     font-family="monospace">
 
-  <!-- Const profile alineada a la izquierda con más tabulación -->
-  <text x="80" y="140" font-family="monospace" font-size="24" fill="#D16969">
-    const profile = &#123;
-  </text>
-  <text x="120" y="170" font-family="monospace" font-size="20" fill="#DCDCAA">
-    name: "Unai Cadenas",
-  </text>
-  <text x="120" y="195" font-family="monospace" font-size="20" fill="#4EC9B0">
-    role: "Web Developer",
-  </text>
-  <text x="120" y="220" font-family="monospace" font-size="20" fill="#569CD6">
-    stack: ["HTML", "CSS", "JS", "React", "Astro", "Tailwind", "Bootstrap", "PHP", "MySQL"]
-  </text>
-  <text x="80" y="250" font-family="monospace" font-size="24" fill="#D16969">
-    &#125;;
-  </text>
+    <text y="0" fill="#ffffff" font-size="42">
+      Hey! I am Unai Cadenas
+    </text>
+
+    <text y="58" fill="#c2c2c2" font-size="28">
+      &gt; Full Stack Web Developer
+    </text>
+
+    <text y="108" fill="#4fc1ff" font-size="24">
+      HTML · CSS · JavaScript — Frontend &amp; Backend
+    </text>
+
+    <text y="150" fill="#7ee787" font-size="20">
+      <tspan x="0" dy="0">
+        Apasionado del desarrollo frontend. Disfruto creando interfaces simples,
+      </tspan>
+      <tspan x="0" dy="28">
+        modernas y funcionales, cuidando la experiencia de usuario y el detalle visual.
+      </tspan>
+    </text>
+  </g>
 </svg>
