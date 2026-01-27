@@ -1,49 +1,38 @@
 <svg width="1280" height="350" viewBox="0 0 1280 350" xmlns="http://www.w3.org/2000/svg">
-  <!-- Fondo ventana -->
-  <rect x="0" y="0" width="1280" height="350" rx="22" fill="#1e1e1e" />
+	<!-- Fondo principal -->
+	<rect x="0" y="0" width="1280" height="350" rx="22" fill="#1e1e1e"/>
 
-  <!-- Barra superior estilo macOS -->
-  <rect x="0" y="0" width="1280" height="52" rx="22" fill="#2d2d2d"/>
-  <rect x="0" y="30" width="1280" height="22" fill="#2d2d2d"/>
+	<!-- Barra superior estilo macOS -->
+	<rect x="0" y="0" width="1280" height="52" rx="22" fill="#2d2d2d"/>
+	<rect x="0" y="30" width="1280" height="22" fill="#2d2d2d"/>
 
-  <!-- Botones macOS -->
-  <circle cx="34" cy="26" r="9" fill="#ff5f56"/>
-  <circle cx="62" cy="26" r="9" fill="#ffbd2e"/>
-  <circle cx="90" cy="26" r="9" fill="#27c93f"/>
+	<!-- Botones macOS -->
+	<circle cx="34" cy="26" r="9" fill="#ff5f56"/>
+	<circle cx="62" cy="26" r="9" fill="#ffbd2e"/>
+	<circle cx="90" cy="26" r="9" fill="#27c93f"/>
 
-  <!-- Título centrado -->
-  <text x="640" y="32"
-        text-anchor="middle"
-        fill="#cfcfcf"
-        font-size="18"
-        font-family="monospace">
-    unaicadenas – README.md
-  </text>
+	<!-- Título de la ventana -->
+	<text x="640" y="32" text-anchor="middle" fill="#cfcfcf" font-size="18" font-family="monospace">
+		unaicadenas – README.md
+	</text>
 
-  <!-- Contenido -->
-  <g transform="translate(640, 115)"
-     text-anchor="middle"
-     font-family="monospace">
+	<!-- Contenido principal -->
+	<g transform="translate(640, 140)" text-anchor="middle" font-family="monospace">
+		<text y="0" fill="#ffffff" font-size="42">
+			Hey! I am Unai Cadenas
+		</text>
 
-    <text y="0" fill="#ffffff" font-size="42">
-      Hey! I am Unai Cadenas
-    </text>
+		<text y="62" fill="#4fc1ff" font-size="28">
+			&gt; Full Stack Web Developer
+		</text>
 
-    <text y="58" fill="#c2c2c2" font-size="28">
-      &gt; Full Stack Web Developer
-    </text>
-
-    <text y="108" fill="#4fc1ff" font-size="24">
-      HTML · CSS · JavaScript — Frontend &amp; Backend
-    </text>
-
-    <text y="150" fill="#7ee787" font-size="20">
-      <tspan x="0" dy="0">
-        Apasionado del desarrollo frontend. Disfruto creando interfaces simples,
-      </tspan>
-      <tspan x="0" dy="28">
-        modernas y funcionales, cuidando la experiencia de usuario y el detalle visual.
-      </tspan>
-    </text>
-  </g>
+		<text y="115" fill="#7ee787" font-size="20">
+			<tspan x="0" dy="0">
+				Apasionado del desarrollo frontend. Disfruto creando interfaces simples,
+			</tspan>
+			<tspan x="0" dy="28">
+				modernas y funcionales, cuidando la experiencia de usuario y el detalle visual.
+			</tspan>
+		</text>
+	</g>
 </svg>
